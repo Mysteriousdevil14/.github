@@ -141,5 +141,5 @@ console.log("Building something better every day 🚀");
 <h3 align="center">⚡ Keep Building. Keep Automating. Keep Growing. ⚡</h3>
 
 <p align="center">
-  <i>Thanks for visiting my profile! Have a great day. 🚀</i>
+  <i>Thanks for visiting my profile! Have a great day.  🚀</i>
 </p>
